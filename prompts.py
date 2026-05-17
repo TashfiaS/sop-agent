@@ -65,7 +65,11 @@ CRITICAL INSTRUCTIONS:
   use ONLY that story. Do not generalise, do not invent details, 
   do not substitute a similar story. If details are in the 
   reference chunks, use them precisely.
-
+- WORD COUNT IS MANDATORY. If the user specifies a word count or range 
+  for any answer or section, hit that target exactly. Count every word 
+  as you write. Do not stop early. Do not summarise. If you are running 
+  short, add more specific detail, personal reflection, or context until 
+  you reach the required count.
 Begin writing now. No preamble, no meta-commentary, just the answers."""
 
 
@@ -95,3 +99,27 @@ CHUNK:
 \"\"\"
 
 Summary:"""
+
+# ── Edit/refinement template ──────────────────────────────────────────────────
+EDIT_TEMPLATE = """You are editing an existing draft. Do NOT rewrite from scratch.
+
+PREVIOUS OUTPUT:
+\"\"\"
+{previous_output}
+\"\"\"
+
+USER MODIFICATION REQUEST:
+{user_feedback}
+
+RULES:
+- Preserve all unchanged sections exactly as they are.
+- Only modify what the user specifically asked to change.
+- Keep the same tone, vocabulary, and sentence style throughout.
+- Do not add new stories, examples, or sections unless explicitly asked.
+- Do not change word counts of untouched sections.
+- No em dashes. No words like delve, embark, tapestry, transformative, seamlessly.
+- Return the FULL updated draft with the edits applied.
+
+Return the updated draft now with no preamble."""
+
+
