@@ -1,0 +1,21 @@
+# Personal SOP documents — never commit these
+my_sops/
+*.pdf
+*.txt
+
+# Vector database — contains your personal data
+chroma_db/
+
+# Python environment
+.new_venv/
+__pycache__/
+*.pyc
+.env
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# Mac junk
+.DS_Store
+
