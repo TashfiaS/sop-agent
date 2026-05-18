@@ -14,11 +14,11 @@ Everything runs locally. Your documents never leave your computer.
 
 ## Interface
 
+### Uploading SOPs to learn your writing style*
 ![SOP Generation Agent Interface](images/ingest_tab.png)
-*Uploading SOPs to learn your writing style*
 
+### Writing a new SOP using your learned style as reference
 ![SOP Generation Agent Generate](images/generate_tab.png)
-*Writing a new SOP using your learned style as reference*
 
 ---
 
