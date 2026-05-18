@@ -151,8 +151,8 @@ Go to the **Generate SOP** tab. Describe what you need in the text box. Be speci
 Write a complete SOP for the Masters in Management Analytics program
 at the University of Toronto.
 
-Background: BSc in Computer Science from BUET, 2 years at Pathao as
-a data analyst, thesis on churn prediction using XGBoost.
+Background: BSc in Information and Engineering from BUP, 2 years at Pathao as
+a data scientist, thesis on Y subject.
 Career goal: data analytics leadership role in fintech.
 ```
 
